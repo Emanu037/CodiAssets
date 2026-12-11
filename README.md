@@ -41,12 +41,6 @@ A aplicação será utilizada internamente pela equipe técnica, com acesso rest
 - Consultar por status do equipamento.
 - Buscar pelo número de patrimônio.
 
-## Integrantes
-
-- Emanuelle de Avila – RA: 2509814
-- João Pedro de Oliveira Moraes – RA: 2524155
-- Maria Clara Thomaz Carneiro – RA: 2524171
-
 ## Tecnologias Utilizadas
 
 - **Linguagem de Programação:** PHP 8.2.3
